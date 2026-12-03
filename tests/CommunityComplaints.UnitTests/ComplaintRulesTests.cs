@@ -75,6 +75,6 @@ public class ComplaintRulesTests
     [Fact]
     public void StatusAfterAssignment_OpenComplaint_MovesToInProgress()
     {
-        ComplaintRules.StatusAfterAssignment(ComplaintRules.Open).ShouldBe(ComplaintRules.Open);
+        ComplaintRules.StatusAfterAssignment(ComplaintRules.Open).ShouldBe(ComplaintRules.InProgress);
     }
 }
