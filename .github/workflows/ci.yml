@@ -230,7 +230,7 @@ jobs:
       # Measured at 40.3% when the gate was added; raise MIN_LINE_COVERAGE as tests are added.
       - name: Fail if line coverage is below the minimum
         env:
-          MIN_LINE_COVERAGE: 38
+          MIN_LINE_COVERAGE: 90
         run: |
           coverage=$(jq '.summary.linecoverage' coverage-report/Summary.json)
           echo "Line coverage: ${coverage}% (minimum ${MIN_LINE_COVERAGE}%)"
